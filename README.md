@@ -4,15 +4,15 @@ A collection of Lua scripts, game automation projects, bots, and utilities devel
 
 ## Repository Structure
 
-| Category | Description |
-|---|---|
-| `games/dice` | Dice game scripts and strategies |
-| `games/limbo` | Limbo game scripts and strategies |
-| `games/blackjack` | Blackjack scripts and tools |
-| `games/crash` | Crash game scripts and tools |
-| `games/other-games` | Scripts for other games |
-| `automation` | General automation scripts |
-| `utilities` | Reusable Lua functions and tools |
+| Category | Description | Status |
+|---|---|---|
+| [games/dice](games/dice/) | Dice game scripts and strategies | Available |
+| `games/limbo` | Limbo game scripts and strategies | Planned |
+| `games/blackjack` | Blackjack scripts and tools | Planned |
+| `games/crash` | Crash game scripts and tools | Planned |
+| `games/other-games` | Scripts for other games | Planned |
+| `automation` | General automation scripts | Planned |
+| `utilities` | Reusable Lua functions and tools | Planned |
 
 ## Features
 
